@@ -243,6 +243,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ### Metadata Forensics
 
+- [Destiny PDF Metadata & Security Inspector](https://nandai.org/tools/pdf-metadata-inspector) - Browser forensics tool that extracts PDF Info and XMP metadata, inspects embedded objects, and flags JavaScript, Launch, and OpenAction triggers locally.
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Cross-platform desktop app that inspects image EXIF metadata locally, maps GPS-tagged photos, imports KML, and exports CSV/JSON.
 - [ExifTool](https://exiftool.org/) by Phil Harvey
 - :zzz: [FOCA](https://github.com/ElevenPaths/FOCA) - FOCA is a tool used mainly to find metadata and hidden information in the documents
