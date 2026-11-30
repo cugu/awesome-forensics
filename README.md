@@ -243,6 +243,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ### Metadata Forensics
 
+- [eml-bates-pdf](https://github.com/hanzili/eml-bates-pdf) - Zero-dependency Python CLI for scanning `.eml` and `.mbox` archives, computing SHA-256 forensic digests, assigning deterministic Bates numbers, and generating CSV/Markdown exhibit indexes.
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Cross-platform desktop app that inspects image EXIF metadata locally, maps GPS-tagged photos, imports KML, and exports CSV/JSON.
 - [ExifTool](https://exiftool.org/) by Phil Harvey
 - :zzz: [FOCA](https://github.com/ElevenPaths/FOCA) - FOCA is a tool used mainly to find metadata and hidden information in the documents
