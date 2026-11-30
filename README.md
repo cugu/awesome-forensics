@@ -131,6 +131,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [bstrings](https://github.com/EricZimmerman/bstrings) - Improved strings utility
 - [bulk_extractor](https://github.com/simsong/bulk_extractor) - Extracts information such as email addresses, creditcard numbers and histrograms from disk images
 - [floss](https://github.com/mandiant/flare-floss) - Static analysis tool to automatically deobfuscate strings from malware binaries
+- [jcarve](https://github.com/Justdjent/jcarve) - Reassembles fragmented JPEGs from disk images by checking which candidate cluster continues the picture already decoded, completing photos that photorec recovers only partially.
 - :star: [photorec](https://www.cgsecurity.org/wiki/PhotoRec) - File carving tool
 - :zzz: [swap_digger](https://github.com/sevagas/swap_digger) - A bash script used to automate Linux swap analysis, automating swap extraction and searches for Linux user credentials, Web form credentials, Web form emails, etc.
 
