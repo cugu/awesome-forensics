@@ -143,7 +143,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :package: [Rekall](https://github.com/google/rekall) - Memory Forensic Framework
 - :package: [volatility](https://github.com/volatilityfoundation/volatility) - The memory forensic framework
 - [VolUtility](https://github.com/kevthehermit/VolUtility) - Web App for Volatility framework
-
+- [SandAnalyze](https://github.com/alicangnll/SandAnalyze) - Forensic binaries for malware research 
 ### Network Forensics
 
 - [Kismet](https://github.com/kismetwireless/kismet) - A passive wireless sniffer
@@ -163,6 +163,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [python-evt](https://github.com/williballenthin/python-evt) - Pure Python parser for classic Windows Event Log files (.evt)
 - [RegRipper3.0](https://github.com/keydet89/RegRipper3.0) - RegRipper is an open source Perl tool for parsing the Registry and presenting it for analysis
 - [RegRippy](https://github.com/airbus-cert/regrippy) - A framework for reading and extracting useful forensics data from Windows registry hives
+- [SandAnalyze](https://github.com/alicangnll/SandAnalyze) - Forensic binaries for malware research
 
 #### NTFS/MFT Processing
 
@@ -196,7 +197,8 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [OpenBackupExtractor](https://github.com/vgmoose/OpenBackupExtractor) - An app for extracting data from iPhone and iPad backups.
 - [iosy](https://opensyntaxx.com/) - A standalone CLI that decompiles iOS apps (.ipa files) into readable Swift projects.
 - [jadx](https://github.com/skylot/jadx) - Command line and GUI tools for producing Java source code from Android Dex and Apk files.
-
+- [SandAnalyze](https://github.com/alicangnll/SandAnalyze) - Forensic binaries for malware research
+- 
 ### Docker Forensics
 
 - :zzz: [dof (Docker Forensics Toolkit)](https://github.com/docker-forensics-toolkit/toolkit) - Extracts and interprets forensic artifacts from disk images of Docker Host systems
@@ -224,6 +226,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [imagemounter](https://github.com/ralphje/imagemounter) - Command line utility and Python package to ease the (un)mounting of forensic disk images
 - [libewf](https://github.com/libyal/libewf) - Libewf is a library and some tools to access the Expert Witness Compression Format (EWF, E01)
 - [xmount](https://www.pinguin.lu/xmount) - Convert between different disk image formats
+- [SandAnalyze](https://github.com/alicangnll/SandAnalyze) - Forensic binaries for malware research 
 
 ### Decryption
 
