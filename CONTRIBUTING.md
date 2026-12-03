@@ -1,6 +1,8 @@
 **:wave: Contributions are welcome! Please read these guidelines before submitting a pull request.**
 
-# :scroll: Contribution Guidelines
+# :scroll: Contribution guidelines
+
+**Minimum repository age.** GitHub repositories must be at least 60 days old. Pull requests that add a younger repository are closed automatically. Please resubmit once the repository reaches 60 days.
 
 ## What belongs on this list
 
