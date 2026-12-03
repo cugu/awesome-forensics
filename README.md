@@ -314,6 +314,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 - [Digital Forensic Challenge Images](https://www.ashemery.com/dfir.html) - Two DFIR challenges with images
 - [Digital Forensics Tool Testing Images](https://sourceforge.net/projects/dftt/)
+- [Kestrel Analytics Practice Images](https://venemalabs.com/training/practice-data/kestrel-cryptominer/) - Synthetic two-host Linux intrusion (exposed Docker API, cryptominer, lateral movement) as E01 and raw images, with questions and answer key.
 
 ### Other
 
