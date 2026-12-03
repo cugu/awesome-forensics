@@ -7,14 +7,21 @@ on:
   schedule:
     - cron:  '0 0 * * 0'
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v1
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      with:
+        persist-credentials: false
     - name: Setup Ruby for use with actions
-      uses: actions/setup-ruby@v1
+      uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4 # v1.346.0
+      with:
+        ruby-version: '3.4'
     - name: Test README.md
       run: |
-        gem install awesome_bot
-        awesome_bot --allow-ssl --request-delay 1 README.md -w "tsurugi-linux.org,dfir.org,reddit.com,securizame.com,forensicfocus.com,malwaretech.com/labs/,digital-forensics.it,blogspot.com,startme.stark4n6.com,aboutdfir.com,cgsecurity.org"
+        gem install awesome_bot --version 1.20.0
+        awesome_bot --allow-ssl --request-delay 1 README.md -w "tsurugi-linux.org,dfir.org,reddit.com,securizame.com,forensicfocus.com,malwaretech.com/labs/,digital-forensics.it,blogspot.com,startme.stark4n6.com,aboutdfir.com,cgsecurity.org,oooverflow.io"
