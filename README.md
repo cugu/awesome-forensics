@@ -2,7 +2,8 @@
 
 Curated list of awesome **free** (mostly open source) forensic analysis tools and resources.
 
-> :star: Recommended · :package: Archived · :zzz: Unmaintained (2+ years)
+> [!IMPORTANT]  
+> The maintainers do not independently test these tools. [Evaluate](https://forensics.wiki/forensic_tooling/#key-criteria-for-evaluating-forensic-tools) them before using them on case evidence. 
 
 - Awesome Forensics
   - [Collections](#collections)
@@ -43,6 +44,10 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ---
 
+:star: Recommended · :package: Archived · :zzz: Unmaintained (2+ years)
+
+---
+
 ## Collections
 
 - [AboutDFIR – The Definitive Compendium Project](https://aboutdfir.com) - Collection of forensic resources for learning and research. Offers lists of certifications, books, blogs, challenges and more
@@ -64,6 +69,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 ### Frameworks
 
 - [AIFT](https://github.com/FlipForensics/AIFT) - AIFT (AI Forensic Triage) parses evidence using dissect and generates AI-assisted forensic reports.
+- [Atlas](https://github.com/AtlasFO/Atlas-Community) - AI-assisted DFIR agent that answers case questions with cited evidence from Volatility 3, Plaso, YARA and other open-source tools, with a web dashboard and full audit trail.
 - :star: [Autopsy](http://www.sleuthkit.org/autopsy/) - SleuthKit GUI
 - :zzz: [dexter](https://github.com/coinbase/dexter) - Dexter is a forensics acquisition framework designed to be extensible and secure
 - :zzz: [dff](https://github.com/arxsys/dff) - Forensic framework
@@ -72,6 +78,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [IntelMQ](https://github.com/certtools/intelmq) - IntelMQ collects and processes security feeds
 - [Kuiper](https://github.com/DFIRKuiper/Kuiper) - Digital Investigation Platform
 - [Laika BOSS](https://github.com/lmco/laikaboss) - Laika is an object scanner and intrusion detection system
+- [Mulder](https://github.com/calebevans/mulder) - Runs local forensic tools on disk, memory, log, and network evidence and records the results in a case database.
 - [OpenRelik](https://openrelik.org/) - Forensic platform to store file artifacts and run workflows
 - :zzz: [PowerForensics](https://github.com/Invoke-IR/PowerForensics) - PowerForensics is a framework for live disk forensic analysis
 - :star: [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit) - Tools for low level forensic analysis
@@ -87,6 +94,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [osquery](https://github.com/osquery/osquery) - SQL powered operating system analytics
 - [POFR](https://github.com/gmagklaras/pofr) - The Penguin OS Flight Recorder collects, stores and organizes for further analysis process execution, file access and network/socket endpoint data from the Linux Operating System.
 - [UAC](https://github.com/tclahr/uac) - UAC (Unix-like Artifacts Collector) is a Live Response collection script for Incident Response that makes use of native binaries and tools to automate the collection of AIX, Android, ESXi, FreeBSD, Linux, macOS, NetBSD, NetScaler, OpenBSD and Solaris systems artifacts.
+- [persisthunt](https://github.com/raj3shp/persisthunt) - A lightweight Linux Persistence hunting & artifact collection script in Bash. It helps speed up investigations by collecting targeted persistence-related artifacts and highlighting suspicious patterns commonly associated with Linux persistence techniques.
 
 ### IOC Scanner
 
@@ -101,7 +109,6 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 - [Acquire](https://github.com/fox-it/acquire) - Acquire is a tool to quickly gather forensic artifacts from disk images or a live system into a lightweight container
 - [ALEX](https://github.com/prosch88/ALEX) - Extract files from ADB devices on Windows, Linux and MacOS. Mostly a wrapper for adbutils.
-- [Amele](https://github.com/noirlang/amele) - Cross-platform digital forensics tool for local and remote disk, RAM, and mobile evidence acquisition across Windows, Linux, Android, and iOS.
 - [artifactcollector](https://github.com/forensicanalysis/artifactcollector) - A customizable agent to collect forensic artifacts on any Windows, macOS or Linux system
 - [AVML](https://github.com/microsoft/avml) - A portable volatile memory acquisition tool for Linux
 - [Belkasoft RAM Capturer](https://belkasoft.com/ram-capturer) - Volatile Memory Acquisition Tool
@@ -150,6 +157,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [Kismet](https://github.com/kismetwireless/kismet) - A passive wireless sniffer
 - [NetworkMiner](https://www.netresec.com/?page=Networkminer) - Network Forensic Analysis Tool
 - [RustNet](https://github.com/domcyrus/rustnet) - A cross-platform network monitoring terminal UI providing real-time visibility into network connections
+- [Wiretap](https://github.com/aixisstudio/Wiretap) - Open-source application firewall and network observer.
 - [Squey](https://squey.org) - Logs/PCAP visualization software designed to detect anomalies and weak signals in large amounts of data.
 - :star: [WireShark](https://www.wireshark.org/) - A network protocol analyzer
 
@@ -164,6 +172,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [python-evt](https://github.com/williballenthin/python-evt) - Pure Python parser for classic Windows Event Log files (.evt)
 - [RegRipper3.0](https://github.com/keydet89/RegRipper3.0) - RegRipper is an open source Perl tool for parsing the Registry and presenting it for analysis
 - [RegRippy](https://github.com/airbus-cert/regrippy) - A framework for reading and extracting useful forensics data from Windows registry hives
+- [Vigie](https://github.com/Bouliw/vigie) - Reads Windows event logs, Linux auth.log files and the macOS unified log, runs Sigma rules on them and writes a report mapped to MITRE ATT&CK, with a timeline.
 
 #### NTFS/MFT Processing
 
@@ -195,6 +204,8 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [MEAT](https://github.com/jfarley248/MEAT) - Perform different kinds of acquisitions on iOS devices
 - [MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) - An automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.
 - :zzz: [OpenBackupExtractor](https://github.com/vgmoose/OpenBackupExtractor) - An app for extracting data from iPhone and iPad backups.
+- [iosy](https://opensyntaxx.com/) - A standalone CLI that decompiles iOS apps (.ipa files) into readable Swift projects.
+- [jadx](https://github.com/skylot/jadx) - Command line and GUI tools for producing Java source code from Android Dex and Apk files.
 
 ### Docker Forensics
 
@@ -242,6 +253,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ### Metadata Forensics
 
+- [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Cross-platform desktop app that inspects image EXIF metadata locally, maps GPS-tagged photos, imports KML, and exports CSV/JSON.
 - [ExifTool](https://exiftool.org/) by Phil Harvey
 - :zzz: [FOCA](https://github.com/ElevenPaths/FOCA) - FOCA is a tool used mainly to find metadata and hidden information in the documents
 - :zzz: [Metagoofil](https://github.com/laramies/metagoofil) - Metadata harvester for extracting metadata from public documents
@@ -263,7 +275,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 - [BelkaCTF](https://belkasoft.com/ctf) - CTFs by Belkasoft
 - [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/?type=ctf) 
-- [DefCon CTFs](https://archive.ooo) - archive of DEF CON CTF challenges.
+- [DefCon CTFs](https://oooverflow.io/archive/) - archive of DEF CON CTF challenges.
 - [Forensics CTFs](https://github.com/apsdehal/awesome-ctf/blob/master/README.md#forensics)
 - [MagnetForensics CTF Challenge](https://www.magnetforensics.com/blog/magnet-weekly-ctf-challenge/)
 - [MalwareTech Labs](https://malwaretech.com/labs/)
@@ -276,6 +288,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ### Web
 
+- [Cyber Talks](https://cybertalks.org/topics/forensics) - Unofficial searchable archive of recorded conference talks on digital forensics, filterable by event and speaker.
 - [ForensicsFocus](https://www.forensicfocus.com/)
 - [SANS Digital Forensics](https://www.sans.org/cybersecurity-focus-areas/digital-forensics-incident-response)
 - [Forensics StartMe by Stark 4N6](https://startme.stark4n6.com)
