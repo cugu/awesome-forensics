@@ -2,7 +2,8 @@
 
 Curated list of awesome **free** (mostly open source) forensic analysis tools and resources.
 
-> :star: Recommended · :package: Archived · :zzz: Unmaintained (2+ years)
+> [!IMPORTANT]  
+> The maintainers do not independently test these tools. [Evaluate](https://forensics.wiki/forensic_tooling/#key-criteria-for-evaluating-forensic-tools) them before using them on case evidence. 
 
 - Awesome Forensics
   - [Collections](#collections)
@@ -43,6 +44,10 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 ---
 
+:star: Recommended · :package: Archived · :zzz: Unmaintained (2+ years)
+
+---
+
 ## Collections
 
 - [AboutDFIR – The Definitive Compendium Project](https://aboutdfir.com) - Collection of forensic resources for learning and research. Offers lists of certifications, books, blogs, challenges and more
@@ -65,6 +70,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 ### Frameworks
 
 - [AIFT](https://github.com/FlipForensics/AIFT) - AIFT (AI Forensic Triage) parses evidence using dissect and generates AI-assisted forensic reports.
+- [Atlas](https://github.com/AtlasFO/Atlas-Community) - AI-assisted DFIR agent that answers case questions with cited evidence from Volatility 3, Plaso, YARA and other open-source tools, with a web dashboard and full audit trail.
 - :star: [Autopsy](http://www.sleuthkit.org/autopsy/) - SleuthKit GUI
 - :zzz: [dexter](https://github.com/coinbase/dexter) - Dexter is a forensics acquisition framework designed to be extensible and secure
 - :zzz: [dff](https://github.com/arxsys/dff) - Forensic framework
@@ -73,6 +79,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [IntelMQ](https://github.com/certtools/intelmq) - IntelMQ collects and processes security feeds
 - [Kuiper](https://github.com/DFIRKuiper/Kuiper) - Digital Investigation Platform
 - [Laika BOSS](https://github.com/lmco/laikaboss) - Laika is an object scanner and intrusion detection system
+- [Mulder](https://github.com/calebevans/mulder) - Runs local forensic tools on disk, memory, log, and network evidence and records the results in a case database.
 - [OpenRelik](https://openrelik.org/) - Forensic platform to store file artifacts and run workflows
 - :zzz: [PowerForensics](https://github.com/Invoke-IR/PowerForensics) - PowerForensics is a framework for live disk forensic analysis
 - :star: [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit) - Tools for low level forensic analysis
@@ -150,6 +157,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [Kismet](https://github.com/kismetwireless/kismet) - A passive wireless sniffer
 - [NetworkMiner](https://www.netresec.com/?page=Networkminer) - Network Forensic Analysis Tool
 - [RustNet](https://github.com/domcyrus/rustnet) - A cross-platform network monitoring terminal UI providing real-time visibility into network connections
+- [Wiretap](https://github.com/aixisstudio/Wiretap) - Open-source application firewall and network observer.
 - [Squey](https://squey.org) - Logs/PCAP visualization software designed to detect anomalies and weak signals in large amounts of data.
 - :star: [WireShark](https://www.wireshark.org/) - A network protocol analyzer
 
@@ -164,6 +172,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [python-evt](https://github.com/williballenthin/python-evt) - Pure Python parser for classic Windows Event Log files (.evt)
 - [RegRipper3.0](https://github.com/keydet89/RegRipper3.0) - RegRipper is an open source Perl tool for parsing the Registry and presenting it for analysis
 - [RegRippy](https://github.com/airbus-cert/regrippy) - A framework for reading and extracting useful forensics data from Windows registry hives
+- [Vigie](https://github.com/Bouliw/vigie) - Reads Windows event logs, Linux auth.log files and the macOS unified log, runs Sigma rules on them and writes a report mapped to MITRE ATT&CK, with a timeline.
 
 #### NTFS/MFT Processing
 
