@@ -2,7 +2,8 @@
 
 Curated list of awesome **free** (mostly open source) forensic analysis tools and resources.
 
-> :star: Recommended · :package: Archived · :zzz: Unmaintained (2+ years)
+> [!IMPORTANT]  
+> The maintainers do not independently test these tools. [Evaluate](https://forensics.wiki/forensic_tooling/#key-criteria-for-evaluating-forensic-tools) them before using them on case evidence. 
 
 - Awesome Forensics
   - [Collections](#collections)
@@ -40,6 +41,10 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
     - [Labs](#labs)
   - [Related Awesome Lists](#related-awesome-lists)
   - [Contributing](#contributing)
+
+---
+
+:star: Recommended · :package: Archived · :zzz: Unmaintained (2+ years)
 
 ---
 
