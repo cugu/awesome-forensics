@@ -100,6 +100,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 ### IOC Scanner
 
 - [Fastfinder](https://github.com/codeyourweb/fastfinder) - Fast customisable cross-platform suspicious file finder. Supports md5/sha1/sha256 hashes, literal/wildcard strings, regular expressions and YARA rules
+- [Feodo Botnet Threat Intel MCP](https://github.com/theluckystrike/feodo-botnet-threat-intel-mcp) - Zero-key MCP server for checking IP addresses against live abuse.ch Feodo Tracker botnet C2 feeds.
 - :zzz: [Fenrir](https://github.com/Neo23x0/Fenrir) - Simple Bash IOC Scanner
 - [Loki](https://github.com/Neo23x0/Loki) - Simple IOC and Incident Response Scanner
 - [Redline](https://fireeye.market/apps/211364) - Free endpoint security tool from FireEye
