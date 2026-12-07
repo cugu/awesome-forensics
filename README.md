@@ -82,6 +82,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [Mulder](https://github.com/calebevans/mulder) - Runs local forensic tools on disk, memory, log, and network evidence and records the results in a case database.
 - [OpenRelik](https://openrelik.org/) - Forensic platform to store file artifacts and run workflows
 - :zzz: [PowerForensics](https://github.com/Invoke-IR/PowerForensics) - PowerForensics is a framework for live disk forensic analysis
+-  [SilentSift](https://silentsift.com/) - Free, browser-based DFIR and malware triage toolkit with 28 client-side tools running locally via WebAssembly.
 - :star: [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit) - Tools for low level forensic analysis
 - [turbinia](https://github.com/google/turbinia) - Turbinia is an open-source framework for deploying, managing, and running forensic workloads on cloud platforms
 - [IPED - Indexador e Processador de Evidências Digitais](https://github.com/sepinf-inc/IPED) - Brazilian Federal Police Tool for Forensic Investigations
