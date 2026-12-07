@@ -80,6 +80,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [Kuiper](https://github.com/DFIRKuiper/Kuiper) - Digital Investigation Platform
 - [Laika BOSS](https://github.com/lmco/laikaboss) - Laika is an object scanner and intrusion detection system
 - [Mulder](https://github.com/calebevans/mulder) - Runs local forensic tools on disk, memory, log, and network evidence and records the results in a case database.
+- [MyIRTeam](https://github.com/9-Security/MyIRTeam) - MCP servers that let an AI agent analyze Windows evidence only through bounded forensic tools, with assessment states for every conclusion and a hash-chained custody ledger.
 - [OpenRelik](https://openrelik.org/) - Forensic platform to store file artifacts and run workflows
 - :zzz: [PowerForensics](https://github.com/Invoke-IR/PowerForensics) - PowerForensics is a framework for live disk forensic analysis
 - :star: [The Sleuth Kit](https://github.com/sleuthkit/sleuthkit) - Tools for low level forensic analysis
