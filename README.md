@@ -250,6 +250,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 
 - :zzz: [Ghiro](https://github.com/Ghirensics/ghiro) - A fully automated tool designed to run forensics analysis over a massive amount of images
 - [sherloq](https://github.com/GuidoBartoli/sherloq) - An open-source digital photographic image forensic toolset
+- [SiliconAperture](https://github.com/kluter/SiliconAperture) - Browser-based tool that measures an object's size, or its distance from the camera, from a single photo. Reads camera data from EXIF and processes photos locally.
 
 ### Metadata Forensics
 
