@@ -245,6 +245,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [Catalyst](https://github.com/SecurityBrewery/catalyst) - Catalyst is an open source security automation and ticket system
 - [dfirtrack](https://github.com/dfirtrack/dfirtrack) - Digital Forensics and Incident Response Tracking application, track systems
 - [iris](https://github.com/dfir-iris/iris-web) - Collaborative Incident Response platform
+* [QuorumProof Verify](https://github.com/Quorum-Proof/quorumproof-verify) - MIT-licensed Python 3.10+ air-gapped evidence-bundle verifier checking SHA-256 hash chains and `MANIFEST.sha256` files using only the standard library (optional `cryptography` extra for detached Ed25519 signatures).
 
 ### Picture Analysis
 
