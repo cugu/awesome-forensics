@@ -260,6 +260,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - [mat2](https://github.com/jvoisin/mat2) - Metadata removal tool, supporting a wide range of commonly used file formats
 - [oletools](https://github.com/decalage2/oletools) - Tools to analyze Microsoft OLE2 files and MS Office documents for malware analysis and forensics
 - [pdf-parser](https://blog.didierstevens.com/programs/pdf-tools/) - Parse and analyze PDF files to extract metadata and identify malicious content
+- [Priviy Photo Metadata Viewer](https://www.priviy.com/en/metadata-viewer) - Browser-based EXIF viewer for JPEG, PNG, WebP and HEIC photos (camera, software, capture date, GPS) that parses files locally in JavaScript without uploading them, and can export a metadata-stripped copy.
 
 ### Steganography
 
