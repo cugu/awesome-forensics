@@ -206,6 +206,7 @@ Curated list of awesome **free** (mostly open source) forensic analysis tools an
 - :zzz: [OpenBackupExtractor](https://github.com/vgmoose/OpenBackupExtractor) - An app for extracting data from iPhone and iPad backups.
 - [iosy](https://opensyntaxx.com/) - A standalone CLI that decompiles iOS apps (.ipa files) into readable Swift projects.
 - [jadx](https://github.com/skylot/jadx) - Command line and GUI tools for producing Java source code from Android Dex and Apk files.
+- [ADBspector](https://github.com/Brav0S1X/adbspector) - Windows CLI tool for read-only Android package triage, inventory, and offline static analysis via ADB.
 
 ### Docker Forensics
 
